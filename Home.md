@@ -1,7 +1,7 @@
 Welcome to the Recipes Library wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/recipes-library).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/recipes-library) and [Modrinth](https://modrinth.com/mod/recipes-library).  
 
 ## Versions
 * [[1.X.X]]

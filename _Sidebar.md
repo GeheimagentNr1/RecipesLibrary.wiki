@@ -2,7 +2,8 @@
 
 ## Versions
 * [[1.X.X]]
-* [[2.X.X]] (Current)
+* [[2.X.X]]
+* [[3.X.X]] (Current)
 
 ## Changelogs
 * [[1.0.0|Changelog 1.0.0]]
